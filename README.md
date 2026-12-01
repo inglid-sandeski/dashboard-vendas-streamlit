@@ -45,8 +45,8 @@ O CSV usa `;` como separador e tem uma venda por linha: vendedor, cliente, munic
 ## ▶️ Como rodar
 
 ```bash
-git clone https://github.com/inglid-sandeski/inglid-sandeski.ied-streamlit.git
-cd inglid-sandeski.ied-streamlit
+git clone https://github.com/inglid-sandeski/dashboard-vendas-streamlit.git
+cd dashboard-vendas-streamlit
 
 pip install -r requirements.txt
 streamlit run appstreamlit.py
@@ -64,5 +64,5 @@ Também dá para abrir o repositório no **GitHub Codespaces**: o ambiente já v
 
 ## 👩‍💻 Autora
 
-**Inglid Sandeski**: estudante de Sistemas de Informação na UNEMAT.
-[GitHub](https://github.com/inglid-sandeski)
+**Inglid Sandeski**, estudante de Sistemas de Informação na UNEMAT.
+[Portfólio](https://inglid-sandeski.github.io) · [LinkedIn](https://www.linkedin.com/in/inglid-sandeski-1077861ba/) · [GitHub](https://github.com/inglid-sandeski)
