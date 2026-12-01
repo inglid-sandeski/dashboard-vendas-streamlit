@@ -2,6 +2,8 @@
 
 Dashboard interativo de vendas feito com Python, Streamlit e Plotly. A partir de um arquivo CSV, ele mostra indicadores (KPIs), 14 gráficos e 2 mapas, e tudo pode ser filtrado por estado, município, loja, categoria, vendedor, período e tipo de cliente.
 
+**🔗 [Ver demonstração online](https://dashboard-vendas-inglid.streamlit.app/)**
+
 ![Visão geral do dashboard, com filtros e KPIs](docs/dashboard-visao-geral.png)
 
 ## ✨ Funcionalidades
